@@ -5,6 +5,11 @@
              System.out.println("Olá Mundo");
          }
      }
+
+# 2 Variáveis Java
+
+https://github.com/gomona157/cadernojava/blob/main/gomona.java
+
 # 3 Olá Mundo kotlin
 
 https://github.com/gomona157/cadernojava
