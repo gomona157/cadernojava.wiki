@@ -14,6 +14,10 @@ https://github.com/gomona157/cadernojava/blob/main/gomona.java
 
 https://github.com/gomona157/cadernojava
 
+# 4 Operações Matematicas
+
+https://github.com/Nego-05/Caderno_Java/blob/main/opmatematicos.kt
+
 # 5 Condição if else kotlin
 
 https://github.com/gomona157/cadernojava/blob/main/condi%C3%A7%C3%A3o.kt
