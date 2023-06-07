@@ -37,3 +37,7 @@ https://github.com/gomona157/cadernojava/blob/main/metodo.java
 # 9 Variáveis Booleana Kotlin
 
 https://github.com/gomona157/cadernojava/blob/main/variaveis.kt 
+
+# 10 Funções Kotlin
+
+https://github.com/gomona157/cadernojava/blob/main/fun%C3%A7oeskotlin.kt
