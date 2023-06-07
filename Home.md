@@ -25,3 +25,7 @@ https://github.com/gomona157/cadernojava/blob/main/condi%C3%A7%C3%A3o.kt
 # 6 Classes em Kotlin
 
 https://github.com/gomona157/cadernojava/blob/main/classesk.kt
+
+# 7 Classes em Java
+
+https://github.com/gomona157/cadernojava/blob/main/classesJ.java
