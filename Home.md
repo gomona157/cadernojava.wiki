@@ -33,3 +33,7 @@ https://github.com/gomona157/cadernojava/blob/main/classesJ.java
 # 8 Métodos Java
 
 https://github.com/gomona157/cadernojava/blob/main/metodo.java
+
+# 9 Variáveis Booleana Kotlin
+
+https://github.com/gomona157/cadernojava/blob/main/variaveis.kt 
