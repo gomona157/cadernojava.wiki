@@ -29,3 +29,7 @@ https://github.com/gomona157/cadernojava/blob/main/classesk.kt
 # 7 Classes em Java
 
 https://github.com/gomona157/cadernojava/blob/main/classesJ.java
+
+# 8 Métodos Java
+
+https://github.com/gomona157/cadernojava/blob/main/metodo.java
