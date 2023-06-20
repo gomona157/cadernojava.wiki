@@ -53,3 +53,7 @@ https://github.com/gomona157/cadernojava/blob/main/classes2.kt
 # 13 Imput em Kotlin
 
 https://github.com/gomona157/cadernojava/blob/main/imputk.kt
+
+# 14 Equação de segundo grau
+
+https://github.com/gomona157/cadernojava/blob/main/equa%C3%A7%C3%A3o.kt
