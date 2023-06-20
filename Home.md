@@ -45,3 +45,7 @@ https://github.com/gomona157/cadernojava/blob/main/fun%C3%A7oeskotlin.kt
 # 11 Funções Kotlin (passando parâmetros e retornando)
 
 https://github.com/gomona157/cadernojava/blob/main/fun%C3%A7oes2.kt
+
+# 12 Classes 2
+
+https://github.com/gomona157/cadernojava/blob/main/classes2.kt
